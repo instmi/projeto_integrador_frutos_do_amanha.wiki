@@ -1,0 +1,7 @@
+## 2. Caracterização da organização parceira
+
+A ONG escolhida para o Projeto Integrador II é a **ONG Frutos do Amanhã**. A ONG está localizada em São Vicente, no bairro Vila Matias, região da Área Continental, historicamente invisibilizada e marcada pelo baixo desenvolvimento social. Fundada em 2011 por sua idealizadora Heloisa Martins, a ONG tem como missão reduzir a desigualdade e vulnerabilidade social daqueles que atende.
+
+O público prioritário da ONG é composto por crianças e adolescentes de 4 a 18 anos e atualmente são atendidos cerca de 80 meninas e 60 meninos, para além das famílias que também são assistidos. A ONG Frutos do Amanhã é movida pela missão de garantir que crianças e suas famílias em situação de risco e vulnerabilidade social tenham acesso a mais segurança, qualidade de vida e dignidade.
+
+Para cumprir com a missão definida, a ONG dispõe de ações, projetos e campanhas. As ações promovidas garantem a distribuição de cestas básicas, doação de kits escolares e de alimentos. Já os projetos contemplam aulas de ballet, aulas de karatê, aulas de reforço escolar e de idiomas, auxílio na inserção de jovens no mercado de trabalho, além de projetos voltados para mães e jovens empreendedores. Por fim, as campanhas buscam levar alegria, cuidado e carinho àqueles e àquelas que participam. Algumas campanhas incluem: de Páscoa, de Dia das Crianças e de Natal.
